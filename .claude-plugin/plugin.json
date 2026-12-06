@@ -1,0 +1,19 @@
+{
+  "name": "menopause-without-hormones-starter",
+  "displayName": "Menopause Without Hormones Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A warm, evidence-based introduction for women in perimenopause and menopause in Canada and the United States who can't take hormones, don't want to, are stopping hormone therapy or haven't decided: why women go without hormones, what causes hot flashes, that real non-hormone options exist, and the warning signs that need a doctor. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-without-hormones-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-without-hormones-starter/issues",
+  "keywords": [
+    "menopause",
+    "hot flashes",
+    "non-hormonal",
+    "night sweats",
+    "perimenopause",
+    "women's health"
+  ]
+}
